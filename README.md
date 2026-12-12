@@ -27,20 +27,15 @@ grid search and 5-fold cross-validation, and choose a decision threshold for the
 Employee_Attrition_Project/
 ├── README.md                              <- this file
 ├── requirements.txt                       <- Python packages needed
+├── .gitignore
 ├── Employee_Attrition_Project.ipynb       <- MAIN NOTEBOOK (all steps, explanations and results)
 ├── demo.py                                <- live demo (interactive prediction in the terminal)
 ├── data/
 │   └── WA_Fn-UseC_-HR-Employee-Attrition.csv   <- the dataset
-├── images/                                <- figures created by the notebook (+ workflow_diagram.png, a drawing for the report)
-├── report/
-│   ├── Employee_Attrition_Project_Report.docx
-│   └── Employee_Attrition_Project_Report.pdf
-├── presentation/
-│   ├── Employee_Attrition_Presentation.pptx
-│   └── Employee_Attrition_Presentation.pdf
-└── docs/
-    └── Rubric_Checklist.md                <- where each rubric requirement is covered
+└── images/                                <- all figures (created by the notebook)
 ```
+
+The project report and presentation slides are submitted separately.
 
 ## 1. Setup
 
