@@ -90,7 +90,7 @@ All random steps use `random_state=42`, so you get exactly the same numbers as i
 **Notebook sections:** 1 problem definition · 2 get the data + test set · 3 exploration and visualization ·
 4 data preparation and feature engineering · 5 model training · 6 hyperparameter tuning · 7 model comparison ·
 8 final model and threshold · 9 test set evaluation · 10 feature interpretation · 11 error analysis (failure cases) ·
-12 summary · 13 limitations · 14 conclusion.
+12 limitations · 13 conclusion.
 
 ## 4. Live demo
 
