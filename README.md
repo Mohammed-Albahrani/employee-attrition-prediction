@@ -26,7 +26,8 @@ grid search and 5-fold cross-validation, and choose a decision threshold for the
 ```
 Employee_Attrition_Project/
 ├── README.md                              <- this file
-├── requirements.txt                       <- Python packages needed
+├── requirements.txt                       <- Python packages needed (exact versions)
+├── .devcontainer/devcontainer.json        <- setup for running online in GitHub Codespaces
 ├── .gitignore
 ├── Employee_Attrition_Project.ipynb       <- MAIN NOTEBOOK (all steps, explanations and results)
 ├── demo.py                                <- live demo (interactive prediction in the terminal)
@@ -37,9 +38,20 @@ Employee_Attrition_Project/
 
 The project report and presentation slides are submitted separately.
 
-## 1. Setup
+## Run online in GitHub (no installation)
 
-You need **Python 3.9 or newer** (we used Python 3.14 with Scikit-Learn 1.8, pandas 3.0, NumPy 2.4, Matplotlib 3.10).
+The easiest way: run everything in your browser with **GitHub Codespaces** (free for personal GitHub accounts, you only need to be signed in).
+
+1. On this repository page, click the green **Code** button → **Codespaces** tab → **Create codespace on main**.
+2. Wait 2–3 minutes. An online VS Code opens and installs Python and all packages automatically.
+3. **Notebook:** open `Employee_Attrition_Project.ipynb` → click **Run All** (if asked for a kernel, choose **Python 3.12**). All results and figures appear in about 1–2 minutes.
+4. **Live demo:** in the terminal at the bottom, type `python demo.py` and press Enter.
+5. When you are done, stop the codespace (github.com/codespaces → **⋯** → **Stop codespace**) so it does not use your free hours.
+
+## 1. Setup (run on your own computer)
+
+You need **Python 3.11 or newer** (we used Python 3.14 with Scikit-Learn 1.8, pandas 3.0, NumPy 2.4, Matplotlib 3.10;
+the exact versions are in `requirements.txt`).
 
 Open a terminal in this folder and install the packages:
 

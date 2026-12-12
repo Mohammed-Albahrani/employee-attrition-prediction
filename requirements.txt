@@ -1,5 +1,6 @@
-numpy
-pandas
-matplotlib
-scikit-learn
-notebook
+numpy==2.4.2
+pandas==3.0.2
+matplotlib==3.10.8
+scikit-learn==1.8.0
+notebook==7.6.6
+ipykernel==7.4.0
