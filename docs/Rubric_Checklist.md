@@ -44,7 +44,7 @@ Status: ✅ done · ⚠️ group must complete/check
 | 5. Results: metrics, confusion matrix, curves, success/failure examples, analysis of *why* | ✅ | §4, Tables 5–9, Figs 5–9 |
 | 6. Conclusion & specific future work | ✅ | §6 |
 | 7. References & formatting | ✅/⚠️ | References [1]–[4]; the rubric asks for journal/conference sources — only the scikit-learn paper is one. Add more yourselves if wanted |
-| GitHub link in the report | ⚠️ | Title page placeholder "[ADD GITHUB REPOSITORY LINK HERE]" |
+| GitHub link in the report | ✅ | Title page: https://github.com/Mohammed-Albahrani/employee-attrition-prediction |
 | "Contributions of Team Members" section | ⚠️ | §7 — placeholders, group must fill in real responsibilities |
 
 ## Deliverable 3 – Code & Repository (25%)
@@ -55,7 +55,7 @@ Status: ✅ done · ⚠️ group must complete/check
 | Code runs without errors | ✅ | Notebook executed top to bottom (44 code cells, 0 errors); `demo.py` tested on all options |
 | Well commented, easy to follow | ✅ | Comments + markdown explanation for every section |
 | Originality & contribution | ✅ | Own analysis, 4 engineered features, overfitting check, threshold selection, interpretation, failure analysis, interactive demo |
-| Public GitHub repo (preferred) or zip | ⚠️ | Group creates repo and pushes; commit history is used to judge contribution, so each member should commit |
+| Public GitHub repo (preferred) or zip | ✅/⚠️ | Public repo created; ⚠️ add Ahmed and Bassam as collaborators so each member commits (commit history is used to judge contribution) |
 
 ## Consistency (slides = demo = report = code)
 
